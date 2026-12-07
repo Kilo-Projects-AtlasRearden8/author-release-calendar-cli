@@ -1,0 +1,65 @@
+{
+  "pub_date": "2026-09-15",
+  "events": [
+    {
+      "name": "Preorder launch",
+      "offset_days": -90,
+      "type": "preorder"
+    },
+    {
+      "name": "ARC distribution",
+      "offset_days": -21,
+      "type": "arc"
+    },
+    {
+      "name": "Ad campaign start",
+      "offset_days": -14,
+      "type": "ad"
+    },
+    {
+      "name": "Ad campaign boost",
+      "offset_days": -7,
+      "type": "ad"
+    },
+    {
+      "name": "Final ad push",
+      "offset_days": -1,
+      "type": "ad"
+    },
+    {
+      "name": "Newsletter: 3-day reminder",
+      "offset_days": -3,
+      "type": "newsletter"
+    },
+    {
+      "name": "Newsletter: Launch day",
+      "offset_days": 0,
+      "type": "newsletter"
+    },
+    {
+      "name": "Social: Teaser campaign starts",
+      "offset_days": -30,
+      "type": "social"
+    },
+    {
+      "name": "Social: Cover reveal",
+      "offset_days": -14,
+      "type": "social"
+    },
+    {
+      "name": "Social: Countdown begins",
+      "offset_days": -7,
+      "type": "social"
+    },
+    {
+      "name": "Social: Launch day posts",
+      "offset_days": 0,
+      "type": "social"
+    },
+    {
+      "name": "Publication day",
+      "offset_days": 0,
+      "type": "pub"
+    }
+  ]
+}
