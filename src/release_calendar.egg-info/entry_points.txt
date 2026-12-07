@@ -1,2 +1,0 @@
-[console_scripts]
-release-cal = release_calendar.cli:main
